@@ -49,5 +49,8 @@
     "erlpack": "github:discord/erlpack",
     "utf-8-validate": "^6.0.3",
     "zlib-sync": "^0.1.9"
+  },
+  "overrides": {
+    "fast-xml-parser": "^5.12.1"
   }
 }
